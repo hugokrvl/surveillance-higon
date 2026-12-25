@@ -1,5 +1,5 @@
 {
-  "date": "24/12/2026 22:52",
+  "date": "25/12/2026 22:09",
   "nb": 34,
   "signaux": [
     {
@@ -126,7 +126,7 @@
       "nom": "IDI",
       "score": 90,
       "statut": "A VERIFIER — signal mais methode peu fiable ici (voir drapeaux)",
-      "pe": 4.6527777,
+      "pe": 4.665738,
       "roe": 13.716999999999999,
       "ca_growth": 136.9,
       "bfr_pct": null,
@@ -304,20 +304,6 @@
       ]
     },
     {
-      "ticker": "TRI.PA",
-      "nom": "TRIGANO",
-      "score": 75,
-      "statut": "INTERESSANT — surveiller, attendre confirmation",
-      "pe": 10.0,
-      "roe": 13.245000000000001,
-      "ca_growth": 1.7999999999999998,
-      "bfr_pct": 20.042620621823946,
-      "price": 132.2,
-      "currency": "EUR",
-      "sector": "Consumer Cyclical",
-      "flags": []
-    },
-    {
       "ticker": "AZM.MI",
       "nom": "AZIMUT",
       "score": 70,
@@ -386,7 +372,7 @@
       "nom": "GL EVENTS",
       "score": 70,
       "statut": "INTERESSANT — surveiller, attendre confirmation",
-      "pe": 11.133094,
+      "pe": 10.85965,
       "roe": 14.95,
       "ca_growth": 8.9,
       "bfr_pct": -3.5370039002977647,
@@ -472,6 +458,20 @@
       "flags": [
         "FINANCIERE — ratios PE/ROE/BFR non comparables (metier = taux)"
       ]
+    },
+    {
+      "ticker": "TRI.PA",
+      "nom": "TRIGANO",
+      "score": 65,
+      "statut": "INTERESSANT — surveiller, attendre confirmation",
+      "pe": 8.872483,
+      "roe": 13.245000000000001,
+      "ca_growth": 1.7999999999999998,
+      "bfr_pct": null,
+      "price": 132.2,
+      "currency": "EUR",
+      "sector": "Consumer Cyclical",
+      "flags": []
     },
     {
       "ticker": "UCG.MI",
